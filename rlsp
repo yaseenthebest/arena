@@ -1,0 +1,7 @@
+git init
+git add README.md
+git commit -m "git init
+git add README.md
+git commit -m "welcome to rlsp rocket league supreme pros"
+git remote add origin https://github.com/yaseenthebest/rlsp-arena.git
+git push -u origin main
